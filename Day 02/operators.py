@@ -27,3 +27,48 @@ print(">", n3 > n4)         # True
 print(">=", n3 >= n4)       # True 
 print("<", n3 < n4)         # False 
 print("<=", n3 <= n4)       # False 
+print()
+
+#assignment operators 
+
+print("using assignment operators")
+n5 = 10 
+n5 += 10 
+print("Sum:", n5)       # 20 
+
+n6 = 20 
+n6 -= 5 
+print("Subtract:", n6)      # 15 
+
+n7 = 5
+n7 *= 2 
+print("Multiplication:", n7)        # 10 
+
+n8 = 10 
+n8 /= 2
+print("Division: ", n8)         # 5.0 
+
+n9 = 13
+n9 %= 2 
+print("Module:", n9)            # 1 
+
+n10 = 10 
+n10 **= 2 
+print("Power:", n10)            # 100
+print()
+
+# logical operators (not, and, or)
+n11 = 50 
+n12 = 30 
+
+print("logical operators")
+print(not False)
+print(not True)
+print(not (n11 > n12))
+
+n13 = True 
+n14 = False 
+print("and Operator:", n13 and n14)
+print("or Operator:", n13 or n14)
+
+print("or Operator:", (n11 == n12) or (n11 > n12))
