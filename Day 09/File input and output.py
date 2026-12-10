@@ -12,6 +12,7 @@
 
 f = open("demo.txt", "r")
 # data = f.read()       # reads entire file 
+# print(data)   
 # print(type(data))   # string 
 
 line1 = f.readline()     # reads one line at a line 
